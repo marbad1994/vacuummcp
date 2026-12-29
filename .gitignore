@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# agent/runtime state
+.shmakk/
+
+# local secrets & captures
+.env
+*.pem
+*.key
+.vansea/
